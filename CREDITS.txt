@@ -1,0 +1,21 @@
+Credits
+
+“bag of Doritos” by naxodou
+https://sketchfab.com/3d-models/bag-of-doritos-afb9eeaf82c94e389b931376aa585173
+Adapted in Blender 5.2. Removed backdrop, simplified mesh, corrected orientation and rear label, created blue, yellow and green variants.
+
+“Crowbar” by MaX3Dd
+https://sketchfab.com/3d-models/crowbar-e8d518d575b04fb39d2581a757d932fb
+Reoriented, scaled and converted for real-time rendering. Custom swing animation.
+
+Both models via Objaverse under CC BY 4.0     https://creativecommons.org/licenses/by/4.0/
+Doritos and its packaging belong to their respective owners. This fan project is independent and unaffiliated.
+
+libjuice by Paul-Louis Ageneau and contributors, unmodified under MPL 2.0. See MPL-2.0.txt.
+https://github.com/paullouisageneau/libjuice/tree/933814f4ebf9cbe5546e705dafec9c72d12214c9
+
+
+Fighter Jet F-16 Disarmed Falcon, supplied FBX, adapted in Blender for real-time rendering.
+https://www.cgtrader.com/free-3d-models/aircraft/military-aircraft/fighter-jet-f-16-disarmed-falcon
+
+F-18 flyby: Sonic Boom Massive by AirMan (trimmed, mono, resampled, fades and spatial mix). https://soundbible.com/1648-Sonic-Boom-Massive.html  CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
